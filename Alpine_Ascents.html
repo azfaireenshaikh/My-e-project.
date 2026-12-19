@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpine Ascents | Explore Beyond Limits</title>
+<!-- External fonts & icon libraries -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Our own stylesheet (all CSS lives here) -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ========== SCROLL PROGRESS BAR ========== -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ========== HEADER / NAVBAR ========== -->
+<header class="header" id="header">
+<nav class="navbar">
+<a href="#home" class="logo"><span class="logo-icon">▲</span> ALPINE <span>ASCENTS</span></a>
+<div class="visitor-box" title="Counts visits on this browser only; it is not a global visitor total."><span class="visitor-icon">◉</span><span id="visitorCount" aria-label="Visits recorded on this browser">Your visits: 0</span></div>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home" class="nav-link active">Home</a></li><li><a href="#about" class="nav-link">About</a></li><li><a href="#history" class="nav-link">History</a></li><li><a href="#styles" class="nav-link">Styles</a></li><li><a href="#techniques" class="nav-link">Techniques</a></li><li><a href="#sheltering" class="nav-link">Mountain Safety &amp; Shelter</a></li><li><a href="#records" class="nav-link">Records</a></li><li><a href="#organizations" class="nav-link">Clubs</a></li><li><a href="#stories" class="nav-link">Success Stories</a></li><li><a href="#gallery" class="nav-link">Gallery</a></li><li><a href="#developments" class="nav-link">Developments</a></li><li><a href="#guidelines" class="nav-link">Guidelines</a></li><li class="nav-contact-item"><button type="button" class="nav-contact-btn" id="openContact">Reach Us <span>↗</span></button></li>
+</ul></nav></header>
+
+<!-- ========== SECTION: HOME / HERO ========== -->
+<section class="hero" id="home"><div class="hero-slider" aria-hidden="true"><div class="hs-slide is-active" data-caption="01 / THE PEAKS" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80')"></div><div class="hs-slide" data-caption="02 / THE CLIMB" style="background-image:url('https://images.unsplash.com/photo-1526963057617-9bc28fd645e5?auto=format&fit=crop&w=1920&q=80')"></div><div class="hs-slide" data-caption="03 / THE TRAIL" style="background-image:url('https://images.unsplash.com/photo-1766946162224-412e5c76a299?auto=format&fit=crop&w=1920&q=80')"></div><div class="hs-slide" data-caption="04 / ABOVE THE CLOUDS" style="background-image:url('https://images.unsplash.com/photo-1757380971719-a937d6eb4f83?auto=format&fit=crop&w=1920&q=80')"></div><div class="hs-slide" data-caption="05 / THE ASCENT" style="background-image:url('https://images.unsplash.com/photo-1766946162229-9dd7987cba3d?auto=format&fit=crop&w=1920&q=80')"></div></div><div class="hero-overlay"></div><div class="hero-content"><p class="eyebrow">THE WORLD IS YOUR SUMMIT</p><h1>GO BEYOND.<br><span>FIND YOUR PEAK.</span></h1><p class="hero-text">Explore the mountains. Discover the spirit of adventure.</p><div class="hero-buttons"><a href="#about" class="btn btn-primary hero-cta">Begin the Journey <span>↗</span></a></div></div><div class="hero-bottom"><span>ADVENTURE · NATURE · DISCOVERY</span></div><div class="hs-controls" role="group" aria-label="Hero slideshow controls"><span class="hs-caption" id="hsCaption">01 / THE PEAKS</span><div class="hs-dots"><button type="button" class="hs-dot is-active" aria-label="Show photo 1"></button><button type="button" class="hs-dot" aria-label="Show photo 2"></button><button type="button" class="hs-dot" aria-label="Show photo 3"></button><button type="button" class="hs-dot" aria-label="Show photo 4"></button><button type="button" class="hs-dot" aria-label="Show photo 5"></button></div><button type="button" class="hs-arrow" id="hsPrev" aria-label="Previous photo">&#8249;</button><button type="button" class="hs-arrow" id="hsNext" aria-label="Next photo">&#8250;</button></div></section>
+
+<!-- ========== SECTION: ABOUT (intro) ========== -->
+<section class="section intro-section reveal" id="about"><div class="section-heading"><p class="eyebrow">A WORLD ABOVE THE ORDINARY</p><h2>Where the journey<br>becomes the <span>story.</span></h2></div><div class="intro-grid"><div class="intro-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3GhjofGhhmNS20pv6Q2vbXKYcJjIhg2HWAMRNJ3oaHGl7CoswkihwsnNx&s=10" alt="Snow-covered alpine mountain under a dramatic sky" loading="lazy" decoding="async"><span class="image-label">THE CALL OF THE MOUNTAINS</span></div><div class="intro-content"><p class="big-text">Mountaineering is more than reaching a summit. It is the pursuit of freedom, resilience and discovery.</p><p>Mountaineering is the sport, art and practice of climbing mountains. It involves physical endurance, technical skills, navigation, planning and an understanding of nature.</p><p>From rocky trails to frozen summits, mountaineers explore some of the most challenging and breathtaking environments on Earth.</p><div class="stats-grid"><div class="stat"><h3>8,848.86<span>m</span></h3><p>Mount Everest</p></div><div class="stat"><h3>14</h3><p>Eight-thousanders</p></div><div class="stat"><h3>7</h3><p>Continents</p></div></div></div></div></section>
+
+<!-- ========== SECTION: HISTORY (timeline) ========== -->
+<section class="section dark-section reveal" id="history"><div class="section-heading center"><p class="eyebrow">FROM THE PAST TO THE PEAKS</p><h2>A brief history<br>of <span>mountaineering.</span></h2><p class="section-description">The history of mountaineering is a story of exploration, scientific curiosity, courage and human achievement.</p></div><div class="timeline">
+<div class="timeline-item"><div class="timeline-date">1786</div><div class="timeline-dot"></div><div class="timeline-content"><h3>The Birth of Modern Mountaineering</h3><p>The first recorded ascent of Mont Blanc marked a major milestone in modern mountaineering and inspired generations of mountain explorers.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">1854</div><div class="timeline-dot"></div><div class="timeline-content"><h3>The Golden Age Begins</h3><p>European mountaineers began exploring and climbing major Alpine peaks, developing new climbing techniques and establishing mountaineering traditions.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">1865</div><div class="timeline-dot"></div><div class="timeline-content"><h3>The Matterhorn Achievement</h3><p>The first ascent of the Matterhorn became one of the most celebrated achievements in Alpine climbing history.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">1953</div><div class="timeline-dot"></div><div class="timeline-content"><h3>Everest Reached</h3><p>The first confirmed ascent of Mount Everest by Edmund Hillary and Tenzing Norgay marked a historic moment in global mountaineering.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">TODAY</div><div class="timeline-dot"></div><div class="timeline-content"><h3>A New Era of Exploration</h3><p>Modern climbers use advanced equipment, improved weather forecasting, navigation systems and responsible expedition practices.</p></div></div>
+</div></section>
+
+<!-- ========== SECTION: CLIMBING STYLES ========== -->
+<section class="section reveal" id="styles"><div class="section-heading"><p class="eyebrow">FIND YOUR WAY UP</p><h2>Different paths.<br><span>One passion.</span></h2></div><div class="style-grid">
+<article class="style-card"><img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_647,q_65,w_640/v1/clients/tucson-redesign/mountain_climber_cliff_rock4_312498f1-2c4e-4950-b0c0-733e574cbb4d.jpg" alt="Rock climber" loading="lazy" decoding="async"><div class="style-card-content"><span class="card-number">01</span><h3>Rock Climbing</h3><p>Climbing natural rock formations using physical strength, balance, technique and specialized equipment.</p></div></article>
+<article class="style-card"><img src="https://alpsinsight.com/wp-content/uploads/2019/02/16CL0564.jpg" alt="Snowy mountain" loading="lazy" decoding="async"><div class="style-card-content"><span class="card-number">02</span><h3>Alpine Climbing</h3><p>A combination of rock, snow and ice climbing in mountainous terrain, often involving long expeditions.</p></div></article>
+<article class="style-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOqCvMXsEWQ_gJ4Mz7AztvJyTmgu-9ZHUokJ3G9xb5WYScntSk4RPJkBo&s=10" alt="Mountain expedition" loading="lazy" decoding="async"><div class="style-card-content"><span class="card-number">03</span><h3>Expedition Climbing</h3><p>Extended journeys to high-altitude mountains requiring planning, logistics, acclimatization and teamwork.</p></div></article>
+<article class="style-card"><img src="https://www.alpineinstitute.com/wp-content/uploads/2025/08/LScottum-Alp-Ice-768x1024.jpg" alt="Ice mountain" loading="lazy" decoding="async"><div class="style-card-content"><span class="card-number">04</span><h3>Ice Climbing</h3><p>Climbing frozen waterfalls, ice formations and icy mountain terrain using specialized equipment.</p></div></article>
+</div></section>
+
+<!-- ========== SECTION: TECHNIQUES ========== -->
+<section class="section technique-section reveal" id="techniques"><div class="technique-grid"><div class="technique-content"><p class="eyebrow">SKILL · KNOWLEDGE · PREPARATION</p><h2>Master the<br><span>mountain.</span></h2><p>Successful mountaineering depends on knowledge, preparation and the ability to adapt to changing mountain environments.</p><div class="technique-list"><div class="technique-item"><span>01</span><div><h3>Navigation</h3><p>Climbers use maps, compasses and GPS to understand their route, track location and make informed decisions in changing terrain.</p></div></div><div class="technique-item"><span>02</span><div><h3>Rope &amp; Belaying</h3><p>Rope systems and belaying help climbers manage rope connections and provide protection during climbing with trained partners.</p></div></div><div class="technique-item"><span>03</span><div><h3>Snow &amp; Ice Skills</h3><p>Climbers learn to recognize snow and ice conditions and understand the use of specialist equipment on frozen terrain.</p></div></div><div class="technique-item"><span>04</span><div><h3>Acclimatization</h3><p>Gradually spending time at higher elevations helps the body adapt to thinner air and reduces altitude-related risks.</p></div></div><div class="technique-item"><span>05</span><div><h3>Teamwork</h3><p>Clear communication, mutual support and careful group decisions help teams respond to challenges on the mountain.</p></div></div></div></div></div></section>
+
+<!-- ========== SECTION: SHELTERING ========== -->
+<section class="section shelter-section reveal" id="sheltering"><div class="section-heading center"><p class="eyebrow">REST · PROTECTION · RECOVERY</p><h2>Find shelter<br>along the <span>way.</span></h2><p class="section-description">A safe place to rest and protect yourself from changing mountain conditions can make a vital difference on an expedition.</p></div><div class="shelter-grid"><article class="shelter-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdHn-yVdzVWn_Mr_gnFwLqIcmqyxoS_EIox2dehr3hkKeYdPJnqBdaaWue&s=10" alt="Expedition tent" loading="lazy" decoding="async"><h3>Expedition Tents</h3><p>Designed to provide protection from wind, snow, cold and challenging mountain weather.</p></article><article class="shelter-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHHneQe7PxBRCQgZbOXwEkMfmIZcZjOIsHYPpq1MS7kgzfTTZjoj5pc9M&s=10" alt="Outdoor camping" loading="lazy" decoding="async"><h3>Bivouac Shelters</h3><p>Temporary emergency or overnight shelters used during mountain journeys.</p></article><article class="shelter-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSooq6A9rjb4EW-NrTn2qS1toMvKu1_68PSPw0EVlE7Jc0vSPiTOIzIHgW2&s=10" alt="Mountain hut" loading="lazy" decoding="async"><h3>Mountain Huts</h3><p>Facilities offering shelter, rest and support along established mountain routes.</p></article></div></section>
+
+<!-- ========== SECTION: HAZARDS ========== -->
+<section class="section hazard-section reveal" id="hazards"><div class="section-heading center"><p class="eyebrow">RESPECT THE MOUNTAIN</p><h2>Know the <span>risks.</span></h2><p class="section-description">Mountains are beautiful, but they are also unpredictable. Knowledge and preparation can help reduce risks.</p></div><div class="hazard-grid"><div class="hazard-card"><div class="hazard-icon">❄</div><h3>Extreme Weather</h3><p>Rapid weather changes, strong winds, snowstorms and cold temperatures.</p></div><div class="hazard-card"><div class="hazard-icon">△</div><h3>Avalanches</h3><p>Snow movement can create dangerous conditions on unstable slopes.</p></div><div class="hazard-card"><div class="hazard-icon">↗</div><h3>Altitude Sickness</h3><p>Reduced oxygen at high altitudes can affect the human body.</p></div><div class="hazard-card"><div class="hazard-icon">◇</div><h3>Crevasses</h3><p>Hidden cracks in glaciers can present serious hazards to climbers.</p></div><div class="hazard-card"><div class="hazard-icon">✳</div><h3>Frostbite</h3><p>Exposure to freezing temperatures can damage skin and underlying tissues.</p></div><div class="hazard-card"><div class="hazard-icon">⌁</div><h3>Rockfall</h3><p>Loose rocks can fall unexpectedly on steep mountain terrain.</p></div></div></section>
+
+<!-- ========== SECTION: RECORDS ========== -->
+<section class="section dark-section reveal" id="records"><div class="section-heading"><p class="eyebrow">HUMAN ACHIEVEMENT</p><h2>Records that<br><span>inspire.</span></h2><p class="section-description">A glimpse into some extraordinary milestones in the world of mountaineering.</p></div><div class="records-grid"><article class="record-card"><div class="record-top"><span>01 / HIGHEST PEAK</span><span>NEPAL / CHINA</span></div><h3>Mount Everest</h3><div class="record-value">8,848.86 <small>m</small></div><p>The highest mountain above sea level, located in the Himalayas.</p><a href="https://education.nationalgeographic.org/resource/mount-everest/" target="_blank" rel="noopener">Explore the mountain ↗</a></article><article class="record-card"><div class="record-top"><span>02 / SECOND HIGHEST</span><span>PAKISTAN / CHINA</span></div><h3>K2</h3><div class="record-value">8,611 <small>m</small></div><p>The second-highest mountain on Earth, located in the Karakoram range.</p><a href="https://www.britannica.com/place/K2" target="_blank" rel="noopener">Explore the mountain ↗</a></article><article class="record-card"><div class="record-top"><span>03 / ALPINE ICON</span><span>EUROPE</span></div><h3>Mont Blanc</h3><div class="record-value">4,806 <small>m*</small></div><p>A celebrated peak in the Alps, associated with the history of modern mountaineering.</p><a href="https://theworldmaps.io/mountains/mont-blanc/" target="_blank" rel="noopener">Explore the mountain ↗</a></article>
+<article class="record-card"><div class="record-top"><span>04 / EIGHT-THOUSANDERS</span><span>WORLDWIDE</span></div><h3>14 Highest Peaks</h3><div class="record-value">14 <small>peaks</small></div><p>There are 14 mountains on Earth that rise above 8,000 metres, all located in the Himalaya and Karakoram ranges.</p><a href="https://www.projectbase8000.com/mountains" target="_blank" rel="noopener">Explore the 8,000ers ↗</a></article>
+<article class="record-card"><div class="record-top"><span>05 / FIRST WOMAN</span><span>EVEREST · 1975</span></div><h3>Junko Tabei</h3><div class="record-value">1975</div><p>Japanese mountaineer Junko Tabei became the first woman to reach the summit of Mount Everest.</p><a href="https://en.wikipedia.org/wiki/Junko_Tabei" target="_blank" rel="noopener">Discover her story ↗</a></article>
+<article class="record-card"><div class="record-top"><span>06 / WINTER FIRST</span><span>KARAKORAM · 2021</span></div><h3>K2 Winter Ascent</h3><div class="record-value">2021</div><p>A Nepali team completed the first confirmed winter ascent of K2, the world's second-highest mountain.</p><a href="https://www.nimsdai.com/k2-winter" target="_blank" rel="noopener">Explore K2 ↗</a></article></div><p class="small-note">*Mont Blanc's measured height varies depending on surveys and conditions. Historical milestones are included alongside peak-height records.</p></section>
+
+<!-- ========== SECTION: ORGANIZATIONS / CLUBS (React mount point) ========== -->
+<section class="section reveal clubs-modern" id="organizations">
+  <div class="section-heading">
+    <p class="eyebrow">THE COMMUNITY OF CLIMBERS</p>
+    <h2>Find your mountain<br><span>community.</span></h2>
+    <p class="section-description">Select an organization to discover its community and explore its location on the map.</p>
+  </div>
+  <!-- React is used only inside this mount point. The rest of the website stays HTML/CSS/JS. -->
+  <div id="clubs-react-root"></div>
+</section>
+<!-- ========== SECTION: SUCCESS STORIES ========== -->
+<section class="section success-section reveal" id="stories">
+  <div class="section-heading">
+    <p class="eyebrow">SUCCESS STORIES · TRIUMPH AT ALTITUDE</p>
+    <h2>Beyond the peak.<br><span>Beyond the story.</span></h2>
+    <p class="section-description">Real breakthroughs of grit, strategy, and human endurance—where years of discipline turned impossible vertical walls and thin-air summits into lasting legacies.</p>
+  </div>
+
+  <div class="success-featured">
+    <div class="success-featured-media">
+      <img src="https://www.magicalnepal.com/wp-content/uploads/2026/11/everest-summit-ridge-climbers-1024x576.jpg" alt="Himalayan summit ridge at dawn" loading="lazy" decoding="async">
+      <span class="success-badge">FEATURED EXPEDITION · 8,848.86 M</span>
+    </div>
+    <div class="success-featured-body">
+      <div class="success-meta">
+        <span>HIMALAYAS · NEPAL</span>
+        <span>•</span>
+        <span>NO SUPPLEMENTAL OXYGEN</span>
+      </div>
+      <h3>Breaking the Thin-Air Barrier on Everest</h3>
+      <p>Once dismissed by physiologists as biologically impossible without bottled oxygen, the 1978 ascent by Reinhold Messner and Peter Habeler reshaped high-altitude mountaineering forever. Relying on alpine-style speed, months of methodical acclimatization, and unwavering trust, they proved that human resilience thrives at the edge of endurance.</p>
+      <div class="success-metrics">
+        <div><strong>1978</strong><span>Historic Milestone</span></div>
+        <div><strong>3 Days</strong><span>Final Summit Push</span></div>
+        <div><strong>8,848m</strong><span>Death Zone Conquered</span></div>
+      </div>
+      <a href="https://www.iies.gusec.edu.in/thin-air-death-everest-2" target="_blank" rel="noopener" class="success-link">Read full expedition chronicle ↗</a>
+    </div>
+  </div>
+
+  <div class="story-grid success-cards-grid">
+    <article class="story-card">
+      <div class="story-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUUPdEiGq8y-erSg9Yas21aKnO0YDb6SkRLqwixtJ4NXBEE0eKgexBclq_&s=10" alt="Karakoram winter peaks" loading="lazy" decoding="async">
+        <span class="story-pill">KARAKORAM · 8,611 M</span>
+      </div>
+      <div class="story-content">
+        <span class="story-tag">WINTER TRIUMPH · 2021</span>
+        <h3>Conquering K2 in the Dead of Winter</h3>
+        <p>For decades, K2 stood as the last 8,000-metre peak unclimbed in winter. Ten Nepali mountaineers united at 8,600 metres, pausing just below the summit to step onto the top together—a triumph of collective pride and Himalayan mastery.</p>
+        <div class="story-footer">
+          <span class="story-stat">−40°C Summit Temp</span>
+          <a href="https://jonkedrowski.com/blog/f/k2-winter-2021-expedition-triumph-and-tragedy" target="_blank" rel="noopener">Explore story ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card">
+      <div class="story-img-wrap">
+        <img src="https://images.theconversation.com/files/656748/original/file-20250320-56-8vpho1.jpg?ixlib=rb-4.1.1&rect=71%2C76%2C3325%2C2138&q=45&auto=format&w=754&fit=clip" alt="Junko Tabei high-altitude alpine summit expedition" loading="lazy" decoding="async">
+        <span class="story-pill">SEVEN SUMMITS</span>
+      </div>
+      <div class="story-content">
+        <span class="story-tag">PIONEERING SPIRIT · 1975</span>
+        <h3>Junko Tabei &amp; The Roof of the World</h3>
+        <p>Surviving an avalanche at Camp II that buried her team beneath snow, Junko Tabei recovered and pressed forward twelve days later to become the first woman atop Everest—and later the first to complete all Seven Summits.</p>
+        <div class="story-footer">
+          <span class="story-stat">7 Continental Peaks</span>
+          <a href="https://www.himalayanrecreation.com/blog/first-women-to-climb-mount-everest" target="_blank" rel="noopener">Discover legacy ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card">
+      <div class="story-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ92oD3YwKZwCrRRSb_-8DmBUkt_MYn3xWCHXiI5HNExecYlp-B_EG85dp&s=10" alt="El Capitan granite big wall" loading="lazy" decoding="async">
+        <span class="story-pill">YOSEMITE · 900 M</span>
+      </div>
+      <div class="story-content">
+        <span class="story-tag">VERTICAL PRECISION · 2017</span>
+        <h3>Free Soloing El Capitan’s Granite Wall</h3>
+        <p>After years of memorizing thousands of microscopic handholds and rehearsing every sequence on rope, Alex Honnold ascended Freerider’s 3,000-foot sheer granite face in under four hours—a masterclass in calm focus and preparation.</p>
+        <div class="story-footer">
+          <span class="story-stat">3h 56m Ascent</span>
+          <a href="https://en.wikipedia.org/wiki/El_Capitan" target="_blank" rel="noopener">Read breakthrough ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== SECTION: GALLERY ========== -->
+<section class="section dark-section reveal" id="gallery"><div class="section-heading"><p class="eyebrow">CAPTURE THE WILD</p><h2>Moments above<br><span>the clouds.</span></h2><p class="section-description">Five glimpses into the wild beauty of climbing and the mountains.</p></div><div class="gallery-grid gallery-five">
+<a href="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=90" target="_blank" rel="noopener" class="gallery-item gallery-large"><img src="https://images.bauerhosting.com/affiliates/sites/2/2025/01/mount-everest-south-side.jpg?ar=16%3A9&fit=crop&crop=top&auto=format&w=2560&q=80" alt="Mountain peaks at sunrise" loading="lazy" decoding="async"><span>01 / THE PEAKS</span></a>
+<a href="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=90" target="_blank" rel="noopener" class="gallery-item"><img src="https://media.istockphoto.com/id/584574568/photo/mountains-landscape.jpg?s=612x612&w=0&k=20&c=78E20f5Le6MRadvEv8q3pzyqqFFIjnhIRzLcsv_X2_M=" alt="Snow covered mountain" loading="lazy" decoding="async"><span>02 / SNOW & ICE</span></a>
+<a href="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1400&q=90" target="_blank" rel="noopener" class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJdkw_TGK6uwOSoKmjwAmoZfO50X5G6QPPG2TYcNW7cA&s=10" alt="Mountain range" loading="lazy" decoding="async"><span>03 / HIGH COUNTRY</span></a>
+<a href="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1400&q=90" target="_blank" rel="noopener" class="gallery-item gallery-large"><img src="https://media.istockphoto.com/id/589436952/photo/mountain-tent-sunrise-on-the-ridge-tracking.jpg?s=612x612&w=0&k=20&c=Z8sPXV-W31YaPC-rv-65nQn2979AEonVsrbKCCXxvSQ=" alt="Mountain campsite" loading="lazy" decoding="async"><span>04 / BASECAMP</span></a>
+<a href="https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&fit=crop&w=1400&q=90" target="_blank" rel="noopener" class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxTH5f516kvmLO8F_JmpETdIDNiKy9iHEwHWZ_rLDz85hGVnmue5v5R3c&s=10" alt="Hiker exploring alpine landscape" loading="lazy" decoding="async"><span>05 / THE TRAIL</span></a></div>
+<div class="video-section"><div class="video-heading"><p class="eyebrow">WATCH · LEARN · EXPLORE</p><h3>Stories from the mountains.</h3><p class="video-intro">Browse documentaries, climbing skills and expedition films.</p></div><div class="video-links"><a href="https://www.youtube.com/results?search_query=mountaineering+documentaries" target="_blank" rel="noopener"><span>01</span><div><strong>Mountaineering Documentaries</strong><small>Expeditions, real stories and mountain journeys</small></div><b>↗</b></a><a href="https://www.youtube.com/results?search_query=mountaineering+beginner+skills" target="_blank" rel="noopener"><span>02</span><div><strong>Climbing Skills for Beginners</strong><small>Learn about techniques, preparation and equipment</small></div><b>↗</b></a><a href="https://www.youtube.com/results?search_query=everest+expedition+film" target="_blank" rel="noopener"><span>03</span><div><strong>Everest Expedition Films</strong><small>Discover journeys to the world's highest summit</small></div><b>↗</b></a><a href="https://www.youtube.com/results?search_query=karakoram+k2+climbing+documentary" target="_blank" rel="noopener"><span>04</span><div><strong>Karakoram &amp; K2 Stories</strong><small>Films about the legendary peaks of Pakistan</small></div><b>↗</b></a><a href="https://www.youtube.com/results?search_query=ice+climbing+film" target="_blank" rel="noopener"><span>05</span><div><strong>Ice Climbing Films</strong><small>Watch climbers explore frozen landscapes</small></div><b>↗</b></a></div></div></section>
+
+<!-- ========== SECTION: DEVELOPMENTS ========== -->
+<section class="section reveal" id="developments"><div class="section-heading"><p class="eyebrow">THE FUTURE OF THE CLIMB</p><h2>New horizons.<br><span>New possibilities.</span></h2></div><div class="development-grid"><article class="development-card"><div class="development-number">01</div><h3>Smart Wearable Technology</h3><p>Wearable devices provide information about fitness, navigation and environmental conditions.</p></article><article class="development-card"><div class="development-number">02</div><h3>Satellite Communication</h3><p>Satellite devices help expedition teams communicate in remote areas with limited connectivity.</p></article><article class="development-card"><div class="development-number">03</div><h3>Advanced Weather Forecasting</h3><p>Digital forecasting tools help climbers understand weather patterns and plan expeditions.</p></article><article class="development-card"><div class="development-number">04</div><h3>Modern Equipment</h3><p>Lightweight materials, improved protective gear and equipment innovations support climbers.</p></article><article class="development-card"><div class="development-number">05</div><h3>Digital Navigation</h3><p>GPS devices, digital maps and route planning applications help climbers navigate terrain.</p></article><article class="development-card"><div class="development-number">06</div><h3>Sustainable Mountaineering</h3><p>Environmental initiatives encourage responsible climbing, waste reduction and mountain preservation.</p></article></div><div class="research-links"><h3>Explore further research</h3><a href="https://www.theuiaa.org/" target="_blank" rel="noopener">UIAA ↗</a><a href="https://www.nationalgeographic.com/adventure" target="_blank" rel="noopener">National Geographic Adventure ↗</a><a href="https://americanalpineclub.org/" target="_blank" rel="noopener">American Alpine Club ↗</a></div></section>
+
+<!-- ========== SECTION: GUIDELINES ========== -->
+<section class="section guidelines-section reveal" id="guidelines"><div class="guidelines-grid"><div class="guidelines-content"><p class="eyebrow">PREPARE BEFORE YOU ASCEND</p><h2>Climb smart.<br><span>Return safe.</span></h2><p>Responsible mountaineering begins with planning, knowledge, teamwork and respect for the environment.</p></div><div class="guidelines-divider" aria-hidden="true"><span class="guidelines-divider-dot"></span></div><div class="guidelines-list"><div class="guideline"><span>01</span><div><h3>Plan Your Route</h3><p>Research the route, conditions and difficulty.</p></div></div><div class="guideline"><span>02</span><div><h3>Check the Weather</h3><p>Monitor forecasts and prepare for changing conditions.</p></div></div><div class="guideline"><span>03</span><div><h3>Carry Essential Equipment</h3><p>Bring appropriate clothing, gear, food and water.</p></div></div><div class="guideline"><span>04</span><div><h3>Respect Altitude</h3><p>Acclimatize properly and recognize warning signs.</p></div></div><div class="guideline"><span>05</span><div><h3>Travel with a Team</h3><p>Communicate and make decisions together.</p></div></div><div class="guideline"><span>06</span><div><h3>Protect Nature</h3><p>Leave no trace and protect mountain ecosystems.</p></div></div><div class="guideline"><span>07</span><div><h3>Know When to Turn Back</h3><p>Safety matters more than reaching the summit.</p></div></div></div></div></section>
+
+<!-- ========== SECTION: REVIEWS ========== -->
+<section class="reviews-section" id="reviews">
+    <div class="reviews-container">
+
+        <div class="reviews-heading">
+            <span class="section-tag">TRAVELLER EXPERIENCES</span>
+            <h2>Guest Reviews</h2>
+            <p>Real experiences from people who explored the mountains with us.</p>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The Hunza trek was beautiful. The team was caring and I felt safe the whole way."</p>
+                <h4>Ayesha Khan</h4>
+                <span>Hunza Valley Trek</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"An unforgettable experience! The guides were supportive and the entire trip was beautifully organized."</p>
+                <h4>Alex Morgan</h4>
+                <span>Everest Base Camp</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The Karakoram expedition was amazing. Every moment was full of adventure and beautiful views."</p>
+                <h4>Sarah Williams</h4>
+                <span>Karakoram Expedition</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★☆</div>
+                <p>"Very good experience! The views were amazing and the guides explained everything clearly."</p>
+                <h4>Ahmed Raza</h4>
+                <span>K2 Base Camp Trek</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"A wonderful hiking experience. Professional guides and excellent arrangements throughout."</p>
+                <h4>James Wilson</h4>
+                <span>Mountain Hiking</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"From the first briefing to the final descent, everything felt thoughtful, safe and wonderfully planned."</p>
+                <h4>Emily Carter</h4>
+                <span>Alpine Adventure</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Fairy Meadows felt like a dream. Everything was well planned and very enjoyable."</p>
+                <h4>Fatima Noor</h4>
+                <span>Fairy Meadows Hike</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The views were breathtaking, but the people made this journey truly special. I would gladly go again."</p>
+                <h4>Daniel Brooks</h4>
+                <span>Mountain Expedition</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"A beautiful challenge and an unforgettable memory. The team's support gave me confidence at every step."</p>
+                <h4>Olivia Bennett</h4>
+                <span>Guided Trek</span>
+            </div>
+
+        </div>
+
+        <div class="review-form-box">
+            <h3>Every Journey Has a Story</h3>
+            <p>Your words could inspire someone to take their first step towards the mountains.</p>
+
+            <form id="reviewForm">
+                <input type="text" id="reviewName"
+                    placeholder="Your Name" required>
+
+                <input type="text" id="reviewTrip"
+                    placeholder="Your Trip Name" required>
+
+                <select id="reviewRating" required>
+                    <option value="">Select Your Rating</option>
+                    <option value="5">★★★★★ - Excellent</option>
+                    <option value="4">★★★★ - Very Good</option>
+                    <option value="3">★★★ - Good</option>
+                    <option value="2">★★ - Average</option>
+                    <option value="1">★ - Poor</option>
+                </select>
+
+                <textarea id="reviewMessage"
+                    placeholder="Write your review..."
+                    rows="4" required></textarea>
+
+                <button type="submit">Submit Review</button>
+            </form>
+
+            <div id="reviewSuccess" class="review-success" role="status" aria-live="polite">
+                <span class="success-mark" aria-hidden="true">✓</span>
+                <span class="success-copy">
+                    <strong>Your story is now part of our journey!</strong>
+                    <small>Thank you for sharing your mountain memories with Alpine Ascents.</small>
+                </span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== SECTION: CLOSING SECTION ========== -->
+<section class="closing-section reveal"><div class="closing-overlay"></div><div class="closing-content"><p class="eyebrow">THE MOUNTAIN IS CALLING</p><h2>Every summit begins<br>with a <span>step.</span></h2></div></section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer" id="footer"><div class="footer-grid"><div class="footer-brand"><a href="#home" class="logo"><span class="logo-icon">▲</span> ALPINE <span>ASCENTS</span></a><p>Explore beyond limits.<br>Discover the extraordinary world of mountains.</p></div><div class="footer-column"><h3>Explore</h3><a href="#about">About</a><a href="#history">History</a><a href="#styles">Climbing Styles</a><a href="#records">Records</a></div><div class="footer-column"><h3>Discover</h3><a href="#organizations">Organizations</a><a href="#stories">Success Stories</a><a href="#gallery">Gallery</a><a href="#developments">Developments</a></div><div class="footer-column"><h3>Learn</h3><a href="#techniques">Techniques</a><a href="#sheltering">Sheltering</a><a href="#hazards">Hazards</a><a href="#guidelines">Guidelines</a></div>
+</div><div class="footer-bottom"><p>© 2026 ALPINE ASCENTS. EXPLORE BEYOND LIMITS.</p></div></footer>
+
+<!-- ========== BOTTOM TICKER ========== -->
+<div class="ticker"><div class="ticker-content"><span>▲ ALPINE ASCENTS</span><span id="tickerDate">DATE</span><span id="tickerTime">TIME</span><span id="tickerLocation" role="button" tabindex="0" aria-label="Click to detect your location">LOCATION: CLICK TO DETECT</span><span>EXPLORE BEYOND LIMITS</span><span>▲ ALPINE ASCENTS</span><span id="tickerDate2">DATE</span><span id="tickerTime2">TIME</span><span id="tickerLocation2" role="button" tabindex="0" aria-label="Click to detect your location">LOCATION: CLICK TO DETECT</span></div></div>
+
+<!-- ========== CONTACT MODAL (opened from navbar) ========== -->
+<div class="contact-modal" id="contactModal" aria-hidden="true">
+  <div class="contact-panel" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <button class="contact-close" type="button" id="closeContact" aria-label="Close contact form">×</button>
+    <p class="contact-kicker">LET'S PLAN YOUR NEXT ADVENTURE</p>
+    <h2 id="contactTitle">Get in <span>touch.</span></h2>
+    <p class="contact-intro">Have a question, need information, or want to know more about mountaineering? Send us a message.</p>
+    <form class="contact-form" id="contactForm">
+      <div class="contact-field"><label for="contactName">YOUR NAME</label><input id="contactName" name="name" type="text" placeholder="Enter your name" required></div>
+      <div class="contact-field"><label for="contactEmail">EMAIL ADDRESS</label><input id="contactEmail" name="email" type="email" placeholder="you@example.com" required></div>
+      <div class="contact-field full"><label for="contactTopic">WHAT IS IT ABOUT?</label><select id="contactTopic" name="topic" required><option value="" disabled selected>Select a topic</option><option>General Information</option><option>Mountaineering &amp; Safety</option><option>Climbing Techniques</option><option>Expeditions &amp; Guidance</option><option>Other Question</option></select></div>
+      <div class="contact-field full"><label for="contactMessage">YOUR MESSAGE</label><textarea id="contactMessage" name="message" placeholder="Write your message here..." required></textarea></div>
+      <div class="contact-feedback" id="contactFeedback" role="status"></div>
+      <div class="contact-submit"><button type="submit">Send Message&nbsp; ↗</button><small>We appreciate your interest in Alpine Ascents.</small></div>
+    </form>
+  </div>
+</div>
+
+<!-- ========== BACK TO TOP BUTTON ========== -->
+<button id="toTop" aria-label="Back to top">↑</button>
+
+<!-- ========== SCRIPTS ========== -->
+<!-- Motion settings read by script.js (JSON data) -->
+<script type="application/json" id="alpine-motion-config">
+{
+  "threshold": 0.14,
+  "rootMargin": "0px 0px -7% 0px",
+  "stagger": 85,
+  "replayOnReentry": true
+}
+</script>
+
+<!-- Libraries: React, ReactDOM, Babel (for the JSX block below), jQuery -->
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- React clubs explorer: JSX must stay inline because Babel compiles it in the browser (works when opened by double-click) -->
+<script type="text/babel">
+const clubData = {
+  uiaa: { label: 'INTERNATIONAL FEDERATION', title: 'UIAA', subtitle: 'International · Switzerland', description: 'The International Climbing and Mountaineering Federation connects national federations and supports responsible climbing, safety, access and environmental initiatives.', location: 'Bern, Switzerland · Federation offices', map: 'UIAA Bern Switzerland', caption: 'UIAA · Switzerland', url: 'https://www.theuiaa.org/' },
+  aac: { label: 'CLIMBING COMMUNITY · USA', title: 'American Alpine Club', subtitle: 'United States · Colorado', description: 'A community supporting climbers with education, publications, climbing resources, grants and programs that help people explore the mountains responsibly.', location: 'Golden, Colorado · United States', map: 'American Alpine Club Golden Colorado', caption: 'American Alpine Club · Colorado', url: 'https://americanalpineclub.org/' },
+  alpine: { label: 'HISTORIC MOUNTAINEERING CLUB', title: 'Alpine Club', subtitle: 'United Kingdom · London', description: 'Founded in the nineteenth century, the Alpine Club supports alpine exploration, mountaineering knowledge, publications, art and research.', location: 'London, United Kingdom · Club address', map: 'Alpine Club London United Kingdom', caption: 'Alpine Club · London', url: 'https://www.alpineclub.org.uk/' },
+  pak: { label: 'PAKISTAN · MOUNTAIN COMMUNITY', title: 'Pakistan Alpine Club', subtitle: 'Pakistan · Islamabad', description: 'The Pakistan Alpine Club promotes mountaineering, climbing, training and exploration in a country home to extraordinary peaks and mountain ranges.', location: 'Islamabad, Pakistan · Club location', map: 'Pakistan Alpine Club Islamabad Pakistan', caption: 'Pakistan Alpine Club · Islamabad', url: 'https://www.alpineclub.org.pk/' },
+  nzc: { label: 'NEW ZEALAND · CLIMBING COMMUNITY', title: 'New Zealand Alpine Club', subtitle: 'New Zealand · Christchurch', description: 'A climbing community offering training, knowledge, support and resources for people exploring New Zealand’s alpine environment.', location: 'Christchurch, New Zealand · Club location', map: 'New Zealand Alpine Club Christchurch', caption: 'New Zealand Alpine Club · Christchurch', url: 'https://alpineclub.org.nz/' },
+  bmc: { label: 'UNITED KINGDOM · CLIMBING COMMUNITY', title: 'British Mountaineering Council', subtitle: 'United Kingdom · Sheffield', description: 'The BMC supports climbers, hill walkers and mountaineers through access advocacy, safety guidance, training and community initiatives.', location: 'Sheffield, United Kingdom · Club location', map: 'British Mountaineering Council Sheffield', caption: 'BMC · Sheffield', url: 'https://www.thebmc.co.uk/' }
+};
+
+function ClubsExplorer() {
+  const [selectedClub, setSelectedClub] = React.useState('uiaa');
+  const club = clubData[selectedClub];
+
+  return (
+    <div className="club-explorer">
+      <div className="club-list" role="tablist" aria-label="Mountaineering clubs">
+        {Object.entries(clubData).map(([key, item], index) => (
+          <button
+            className={`club-tab ${selectedClub === key ? 'active' : ''}`}
+            data-club={key}
+            key={key}
+            type="button"
+            role="tab"
+            aria-selected={selectedClub === key}
+            onClick={() => setSelectedClub(key)}
+          >
+            <span className="club-mark">{String(index + 1).padStart(2, '0')}</span>
+            <span><strong>{item.title}</strong><small>{item.subtitle}</small></span>
+            <span className="club-arrow">↗</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="club-detail" key={selectedClub}>
+        <div className="club-detail-top">
+          <div><span className="club-label">{club.label}</span><h3>{club.title}</h3></div>
+          <a className="club-website" href={club.url} target="_blank" rel="noopener noreferrer">Official website ↗</a>
+        </div>
+        <p>{club.description}</p>
+        <div className="club-location">
+          <span>⌖</span>
+          <div><small>LOCATION</small><strong>{club.location}</strong></div>
+        </div>
+        <div className="club-map-wrap">
+          <iframe
+            key={club.map}
+            title={`${club.title} location map`}
+            src={`https://maps.google.com/maps?q=${encodeURIComponent(club.map)}&z=11&output=embed`}
+            loading="lazy"
+          ></iframe>
+          <div className="map-overlay-label"><span className="map-live-dot"></span>{club.caption}</div>
+        </div>
+        <div className="club-switch-hint">↖ Select another organization to update the location</div>
+      </div>
+    </div>
+  );
+}
+
+const clubsRoot = ReactDOM.createRoot(document.getElementById('clubs-react-root'));
+clubsRoot.render(<ClubsExplorer />);
+</script>
+
+<!-- Our own JavaScript (all other JS lives here) -->
+<script src="script.js"></script>
+
+<!-- Request the visitor's location automatically when the page first opens. -->
+<script>
+  window.addEventListener('load', function () {
+    const locationButton = document.getElementById('tickerLocation');
+    if (locationButton) {
+      // Reuse the existing location-detection handler from script.js.
+      locationButton.click();
+    }
+  }, { once: true });
+</script>
+</body>
+</html>
